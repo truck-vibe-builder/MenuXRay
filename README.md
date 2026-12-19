@@ -2,14 +2,14 @@
   <img src="assets/menuxray.svg" width="128" alt="MenuXRay icon">
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/main.png" width="820" alt="MenuXRay main window">
-</p>
-
 <h1 align="center">MenuXRay</h1>
 
 <p align="center">
   An X-ray for your application menu: find out what every entry is, where it lives and whether it still works.
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/main.png" alt="MenuXRay main window">
 </p>
 
 <p align="center">
