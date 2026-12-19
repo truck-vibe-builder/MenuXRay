@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/main.png" width="820" alt="MenuXRay main window">
+  <img src="docs/screenshots/main.png" alt="MenuXRay main window">
 </p>
 
 ---
