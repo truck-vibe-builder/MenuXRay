@@ -5,7 +5,7 @@
 <h1 align="center">MenuXRay</h1>
 
 <p align="center">
-  An X-ray for your application menu: find out what every entry is, where it lives and whether it still works.
+  An X-ray for your Linux application menu: find out what every entry is, where it lives and whether it still works.
 </p>
 
 <p align="center">
