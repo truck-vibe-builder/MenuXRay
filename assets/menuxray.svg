@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!--
+    MenuXRay - application icon.
+    Original artwork, hand-written in SVG for this project.
+    Inspired only by the STYLE of the Papirus icon theme (64x64 grid, rounded square,
+    flat colours, darker lower band, simple glyph). Nothing in this file was copied
+    from Papirus or from any other icon theme.
+    No fonts, embedded images or third-party libraries are used.
+  -->
+  <defs>
+    <linearGradient id="mx-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa94d"/>
+      <stop offset="1" stop-color="#f0690f"/>
+    </linearGradient>
+    <clipPath id="mx-shape">
+      <rect x="4" y="4" width="56" height="56" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background: rounded square with a darker lower band -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#mx-bg)"/>
+  <rect x="4" y="34" width="56" height="26" fill="#000000" opacity="0.10" clip-path="url(#mx-shape)"/>
+
+  <!-- Soft card shadow -->
+  <rect x="12" y="14" width="38" height="40" rx="6" fill="#000000" opacity="0.14"/>
+
+  <!-- Menu card -->
+  <rect x="12" y="12" width="38" height="40" rx="6" fill="#ffffff"/>
+
+  <!-- Menu rows: status dot + text line -->
+  <circle cx="19" cy="22" r="2.6" fill="#2ec27e"/>
+  <rect x="25" y="20.3" width="20" height="3.4" rx="1.7" fill="#d5cbc3"/>
+
+  <circle cx="19" cy="31" r="2.6" fill="#e5a50a"/>
+  <rect x="25" y="29.3" width="14" height="3.4" rx="1.7" fill="#d5cbc3"/>
+
+  <circle cx="19" cy="40" r="2.6" fill="#e01b24"/>
+  <rect x="25" y="38.3" width="10" height="3.4" rx="1.7" fill="#d5cbc3"/>
+
+  <!-- Magnifier / X-ray -->
+  <circle cx="41" cy="43" r="11" fill="#000000" opacity="0.16"/>
+  <line x1="49.2" y1="51.2" x2="55.5" y2="57.5" stroke="#000000" stroke-width="5.5" stroke-linecap="round" opacity="0.16"/>
+
+  <line x1="49.2" y1="50.2" x2="55.5" y2="56.5" stroke="#6b2d0a" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="40" cy="41" r="11" fill="#fff1e3" stroke="#6b2d0a" stroke-width="4"/>
+
+  <!-- The X from the name -->
+  <line x1="35.5" y1="36.5" x2="44.5" y2="45.5" stroke="#e8590c" stroke-width="3.4" stroke-linecap="round"/>
+  <line x1="44.5" y1="36.5" x2="35.5" y2="45.5" stroke="#e8590c" stroke-width="3.4" stroke-linecap="round"/>
+
+  <!-- Glass highlight -->
+  <path d="M 33.5 36 A 8 8 0 0 1 38 33.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.9"/>
+</svg>

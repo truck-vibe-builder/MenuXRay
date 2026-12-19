@@ -1,0 +1,619 @@
+# Portuguese (Portugal) translation for MenuXRay.
+# Copyright (C) 2026 MenuXRay contributors
+# This file is distributed under the same license as the MenuXRay project.
+msgid ""
+msgstr ""
+"Project-Id-Version: MenuXRay\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 23:16+0000\n"
+"PO-Revision-Date: 2026-10-23 14:15+0000\n"
+"Last-Translator: MenuXRay contributors\n"
+"Language: pt_PT\n"
+"Language-Team: Portuguese (Portugal)\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Utility"
+msgstr "Utilitários"
+
+msgid "Development"
+msgstr "Desenvolvimento"
+
+msgid "Office"
+msgstr "Escritório"
+
+msgid "Graphics"
+msgstr "Gráficos"
+
+msgid "Internet"
+msgstr "Internet"
+
+msgid "Sound & Video"
+msgstr "Som e vídeo"
+
+msgid "Education"
+msgstr "Educação"
+
+msgid "Games"
+msgstr "Jogos"
+
+msgid "Science"
+msgstr "Ciência"
+
+msgid "Settings"
+msgstr "Definições"
+
+msgid "System tools"
+msgstr "Ferramentas do sistema"
+
+msgid "New launcher"
+msgstr "Novo lançador"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Create launcher"
+msgstr "Criar lançador"
+
+msgid "Choose…"
+msgstr "Escolher…"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "Optional: what does it do?"
+msgstr "Opcional: o que faz?"
+
+msgid "Description"
+msgstr "Descrição"
+
+msgid "Command to run, for example: my-app --option"
+msgstr "Comando a executar, por exemplo: a-minha-app --opção"
+
+msgid "Command"
+msgstr "Comando"
+
+msgid "Icon name or file"
+msgstr "Nome ou ficheiro do ícone"
+
+msgid "Icon"
+msgstr "Ícone"
+
+msgid "Optional"
+msgstr "Opcional"
+
+msgid "Working folder"
+msgstr "Pasta de trabalho"
+
+msgid "Category"
+msgstr "Categoria"
+
+msgid "Words separated by ;"
+msgstr "Palavras separadas por ;"
+
+msgid "Keywords"
+msgstr "Palavras-chave"
+
+msgid "Run in a terminal"
+msgstr "Executar num terminal"
+
+#, python-format
+msgid "Will be saved as %s"
+msgstr "Será guardado como %s"
+
+#, python-format
+msgid "Executable found at %s"
+msgstr "Executável encontrado em %s"
+
+#, python-format
+msgid "The executable “%s” does not exist on the system."
+msgstr "O executável «%s» não existe no sistema."
+
+msgid "Images"
+msgstr "Imagens"
+
+msgid "Choose the program to run"
+msgstr "Escolha o programa a executar"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Choose an icon"
+msgstr "Escolha um ícone"
+
+msgid "Choose the working folder"
+msgstr "Escolha a pasta de trabalho"
+
+msgid "Select"
+msgstr "Selecionar"
+
+msgid "Please enter a name."
+msgstr "Indique um nome."
+
+msgid "Please enter the command to run."
+msgstr "Indique o comando a executar."
+
+msgid "Active and visible in the menu"
+msgstr "Ativa e visível no menu"
+
+msgid "Not shown in the menu"
+msgstr "Não aparece no menu"
+
+msgid "Orphan: it can no longer run"
+msgstr "Órfã: já não pode ser executada"
+
+msgid "User"
+msgstr "Utilizador"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "Flatpak"
+msgstr "Flatpak"
+
+msgid "Snap"
+msgstr "Snap"
+
+msgid "AppImage"
+msgstr "AppImage"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "Orphan"
+msgstr "Órfã"
+
+msgid "Not in menu"
+msgstr "Fora do menu"
+
+msgid "Overridden"
+msgstr "Substituída"
+
+msgid "All"
+msgstr "Todas"
+
+msgid "Orphans"
+msgstr "Órfãs"
+
+msgid "Hidden"
+msgstr "Escondidas"
+
+msgid "Overrides"
+msgstr "Substituições"
+
+msgid "Other desktop"
+msgstr "Outro ambiente"
+
+msgid "Every entry in this group"
+msgstr "Todas as entradas deste grupo"
+
+msgid "Apps installed as Flatpaks"
+msgstr "Aplicações instaladas como Flatpak"
+
+msgid "Apps installed as Snap packages"
+msgstr "Aplicações instaladas como pacotes Snap"
+
+msgid "Shortcuts that launch an AppImage file"
+msgstr "Atalhos que lançam um ficheiro AppImage"
+
+msgid "Apps that run inside a terminal window"
+msgstr "Aplicações que correm numa janela de terminal"
+
+msgid "Entries whose executable no longer exists"
+msgstr "Entradas cujo executável já não existe"
+
+msgid "Entries that ask not to be shown in the menu (NoDisplay or Hidden)"
+msgstr "Entradas que pedem para não aparecer no menu (NoDisplay ou Hidden)"
+
+msgid ""
+"Entries that share the same ID with another file. Only one of them is "
+"used: the one in the folder with the highest priority (the user folder "
+"wins over the system ones)"
+msgstr ""
+"Entradas que partilham o mesmo ID com outro ficheiro. Só uma é usada: a "
+"da pasta com maior prioridade (a pasta do utilizador tem prioridade sobre"
+" as do sistema)"
+
+msgid "Entries meant for other desktop environments (OnlyShowIn / NotShowIn)"
+msgstr ""
+"Entradas pensadas para outros ambientes de trabalho (OnlyShowIn / "
+"NotShowIn)"
+
+msgid "Select an app in the list to see everything about it."
+msgstr "Selecione uma aplicação na lista para ver toda a informação sobre ela."
+
+msgid "Scanning the menu…"
+msgstr "A analisar o menu…"
+
+msgid "Location"
+msgstr "Localização"
+
+msgid "Execution"
+msgstr "Execução"
+
+msgid "Menu and desktop"
+msgstr "Menu e ambiente de trabalho"
+
+msgid "What it does"
+msgstr "O que faz"
+
+msgid "Shortcut actions"
+msgstr "Ações do atalho"
+
+msgid "MIME types"
+msgstr "Tipos MIME"
+
+msgid "Test run"
+msgstr "Testar execução"
+
+msgid "Open folder"
+msgstr "Abrir pasta"
+
+msgid "Copy path"
+msgstr "Copiar caminho"
+
+msgid "View .desktop"
+msgstr "Ver .desktop"
+
+msgid "Move to trash"
+msgstr "Mover para o lixo"
+
+msgid "Hide from menu"
+msgstr "Ocultar do menu"
+
+msgid "It also does not appear in the menu:"
+msgstr "Além disso, não aparece no menu:"
+
+msgid "Ready to use (D-Bus activation, no direct executable)."
+msgstr "Pronta a usar (ativação por D-Bus, sem executável direto)."
+
+msgid "File"
+msgstr "Ficheiro"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Origin"
+msgstr "Origem"
+
+msgid "Package"
+msgstr "Pacote"
+
+msgid "Fetching…"
+msgstr "A obter…"
+
+msgid "Executable (Exec)"
+msgstr "Executável (Exec)"
+
+#, python-format
+msgid "%s  (not found)"
+msgstr "%s  (não encontrado)"
+
+msgid "TryExec"
+msgstr "TryExec"
+
+msgid "Runs in terminal"
+msgstr "Corre no terminal"
+
+msgid "Yes"
+msgstr "Sim"
+
+msgid "No"
+msgstr "Não"
+
+msgid "Icon (name)"
+msgstr "Ícone (nome)"
+
+msgid "Icon file"
+msgstr "Ficheiro do ícone"
+
+msgid "not found"
+msgstr "não encontrado"
+
+msgid "— (no icon set)"
+msgstr "— (sem ícone definido)"
+
+msgid "Categories"
+msgstr "Categorias"
+
+msgid "Window class"
+msgstr "Classe da janela"
+
+msgid "Only show in"
+msgstr "Mostrar apenas em"
+
+msgid "Do not show in"
+msgstr "Não mostrar em"
+
+msgid "Overridden by"
+msgstr "Substituída por"
+
+msgid "Replaces"
+msgstr "Substitui"
+
+msgid ""
+"This shortcut has no description. Check the “Executable (Exec)” field and"
+" the package to find out what it is."
+msgstr ""
+"Este atalho não tem descrição. Consulte o campo «Executável (Exec)» e o "
+"pacote para perceber o que é."
+
+#, python-format
+msgid "Keywords: %s"
+msgstr "Palavras-chave: %s"
+
+#, python-format
+msgid "MIME types (%d)"
+msgstr "Tipos MIME (%d)"
+
+msgid "Show in menu"
+msgstr "Mostrar no menu"
+
+msgid ""
+"Creates or edits a file in ~/.local/share/applications.\n"
+"It never touches system files and can be undone."
+msgstr ""
+"Cria ou edita um ficheiro em ~/.local/share/applications.\n"
+"Nunca toca nos ficheiros do sistema e pode ser desfeito."
+
+msgid "not identified"
+msgstr "não identificado"
+
+msgid "Rescan (F5)"
+msgstr "Analisar de novo (F5)"
+
+msgid "New launcher…"
+msgstr "Novo lançador…"
+
+msgid "About MenuXRay"
+msgstr "Sobre o MenuXRay"
+
+msgid "Quit"
+msgstr "Sair"
+
+msgid "Main menu"
+msgstr "Menu principal"
+
+msgid "Filter by name, ID or command…"
+msgstr "Filtrar por nome, ID ou comando…"
+
+msgid "No application matches the filter."
+msgstr "Nenhuma aplicação corresponde ao filtro."
+
+msgid "Legend"
+msgstr "Legenda"
+
+msgid "Scanning…"
+msgstr "A analisar…"
+
+#, python-format
+msgid "%d of %d entries"
+msgstr "%d de %d entradas"
+
+#, python-format
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] "%d entrada"
+msgstr[1] "%d entradas"
+
+#, python-format
+msgid "%d orphan"
+msgid_plural "%d orphans"
+msgstr[0] "%d órfã"
+msgstr[1] "%d órfãs"
+
+#, python-format
+msgid "Could not create the launcher: %s"
+msgstr "Não foi possível criar o lançador: %s"
+
+#, python-format
+msgid "Launcher “%s” created: %s"
+msgstr "Lançador «%s» criado: %s"
+
+msgid "GIO could not parse the .desktop file."
+msgstr "O GIO não conseguiu interpretar o ficheiro .desktop."
+
+#, python-format
+msgid "“%s” was launched."
+msgstr "«%s» foi iniciada."
+
+#, python-format
+msgid "Could not launch “%s”: %s"
+msgstr "Não foi possível iniciar «%s»: %s"
+
+#, python-format
+msgid "Could not open the folder: %s"
+msgstr "Não foi possível abrir a pasta: %s"
+
+#, python-format
+msgid "Path copied: %s"
+msgstr "Caminho copiado: %s"
+
+#, python-format
+msgid "Could not read the file: %s"
+msgstr "Não foi possível ler o ficheiro: %s"
+
+msgid "Close"
+msgstr "Fechar"
+
+#, python-format
+msgid "Could not change the entry: %s"
+msgstr "Não foi possível alterar a entrada: %s"
+
+#, python-format
+msgid "“%s” hidden. File: %s"
+msgstr "«%s» ocultada. Ficheiro: %s"
+
+#, python-format
+msgid "“%s” is visible in the menu again."
+msgstr "«%s» voltou a aparecer no menu."
+
+#, python-format
+msgid "“%s” is visible again (override removed)."
+msgstr "«%s» voltou a aparecer (substituição removida)."
+
+#, python-format
+msgid "Move “%s” to the trash?"
+msgstr "Mover «%s» para o lixo?"
+
+#, python-format
+msgid "Only the shortcut %s is moved. The application itself is not uninstalled."
+msgstr "Só o atalho %s é movido. A aplicação em si não é desinstalada."
+
+#, python-format
+msgid "Could not move to the trash: %s"
+msgstr "Não foi possível mover para o lixo: %s"
+
+#, python-format
+msgid "Shortcut “%s” moved to the trash."
+msgstr "Atalho «%s» movido para o lixo."
+
+#, python-format
+msgid "Version %s"
+msgstr "Versão %s"
+
+msgid "October 2026"
+msgstr "Outubro 2026"
+
+msgid ""
+"An X-ray for your application menu. See what every entry is, where it "
+"lives, which package owns it and whether it still works. Hide the entries"
+" you do not want, safely and reversibly."
+msgstr ""
+"Uma radiografia ao menu de aplicações. Veja o que é cada entrada, onde "
+"está, a que pacote pertence e se ainda funciona. Oculte as entradas que "
+"não quer, de forma segura e reversível."
+
+msgid "Designed for Linux desktops with GTK 3, such as GNOME, XFCE and LXQt."
+msgstr ""
+"Pensado para ambientes de trabalho Linux com GTK 3, como GNOME, XFCE e "
+"LXQt."
+
+#, python-format
+msgid ""
+"The entries come from the .desktop files described by the %(desktop)s, "
+"found in the folders defined by the %(basedir)s: system, user, Flatpak "
+"and Snap."
+msgstr ""
+"As entradas vêm dos ficheiros .desktop descritos na %(desktop)s, que "
+"estão nas pastas definidas pela %(basedir)s: sistema, utilizador, Flatpak"
+" e Snap."
+
+msgid "Desktop Entry Specification"
+msgstr "Especificação Desktop Entry"
+
+msgid "XDG Base Directory Specification"
+msgstr "Especificação XDG Base Directory"
+
+msgid ""
+"The package that owns each entry is found with dpkg, rpm or pacman, when "
+"one of them is installed."
+msgstr ""
+"O pacote a que cada entrada pertence é descoberto com o dpkg, o rpm ou o "
+"pacman, quando algum deles está instalado."
+
+msgid "Technologies used"
+msgstr "Tecnologias utilizadas"
+
+msgid "Python 3 and PyGObject"
+msgstr "Python 3 e PyGObject"
+
+msgid "GTK 3 with the built-in Adwaita theme and custom CSS for a GTK 4 look"
+msgstr "GTK 3 com o tema Adwaita incluído e CSS próprio para o aspeto do GTK 4"
+
+msgid "GLib and GIO to launch apps and move files to the trash"
+msgstr "GLib e GIO para lançar aplicações e mover ficheiros para o lixo"
+
+msgid "freedesktop.org Desktop Entry and XDG specifications"
+msgstr "Especificações Desktop Entry e XDG do freedesktop.org"
+
+msgid "Symbolic icons from your desktop's icon theme (Adwaita by default)"
+msgstr ""
+"Ícones simbólicos do tema de ícones do ambiente de trabalho (Adwaita por "
+"omissão)"
+
+msgid ""
+"The icon is original artwork inspired by the style of the Papirus icon "
+"theme; nothing was copied from it."
+msgstr ""
+"O ícone é um desenho original, inspirado no estilo do tema de ícones "
+"Papirus; nada foi copiado."
+
+#, python-format
+msgid "GitHub: %s"
+msgstr "GitHub: %s"
+
+msgid "Flatpak (user)"
+msgstr "Flatpak (utilizador)"
+
+msgid "Flatpak (system)"
+msgstr "Flatpak (sistema)"
+
+#, python-format
+msgid "The TryExec “%s” was not found on the system."
+msgstr "O TryExec «%s» não foi encontrado no sistema."
+
+msgid "The .desktop file has no usable Exec line."
+msgstr "O ficheiro .desktop não tem uma linha Exec utilizável."
+
+#, python-format
+msgid "The Flatpak app “%s” is no longer installed."
+msgstr "A aplicação Flatpak «%s» já não está instalada."
+
+msgid "Broken symbolic link: the target file no longer exists."
+msgstr "Ligação simbólica quebrada: o ficheiro de destino já não existe."
+
+#, python-format
+msgid "Could not read the file (%s)."
+msgstr "Não foi possível ler o ficheiro (%s)."
+
+msgid "Invalid .desktop file: the [Desktop Entry] group is missing."
+msgstr "Ficheiro .desktop inválido: falta o grupo [Desktop Entry]."
+
+msgid "NoDisplay=true: the app asks not to be shown in the menu."
+msgstr "NoDisplay=true: a aplicação pede para não aparecer no menu."
+
+msgid "Hidden=true: the entry is marked as deleted."
+msgstr "Hidden=true: a entrada está marcada como apagada."
+
+#, python-format
+msgid "OnlyShowIn=%s: does not include the current desktop."
+msgstr "OnlyShowIn=%s: não inclui o ambiente de trabalho atual."
+
+#, python-format
+msgid "NotShowIn=%s: excludes the current desktop."
+msgstr "NotShowIn=%s: exclui o ambiente de trabalho atual."
+
+#, python-format
+msgid "Overridden by another file with the same ID: %s"
+msgstr "Substituída por outro ficheiro com o mesmo ID: %s"
+
+#, python-format
+msgid "Flatpak: %s"
+msgstr "Flatpak: %s"
+
+#, python-format
+msgid "Snap: %s"
+msgstr "Snap: %s"
+
+msgid "AppImage (standalone file, no package manager)"
+msgstr "AppImage (ficheiro autónomo, sem gestor de pacotes)"
+
+msgid "Package of the shortcut"
+msgstr "Pacote do atalho"
+
+msgid "none (created by the user or by an app)"
+msgstr "nenhum (criado pelo utilizador ou por uma aplicação)"
+
+msgid "Package of the binary"
+msgstr "Pacote do binário"
+
+msgid "none (file in the home folder)"
+msgstr "nenhum (ficheiro na pasta pessoal)"
+
+msgid "The file has no [Desktop Entry] group."
+msgstr "O ficheiro não tem o grupo [Desktop Entry]."
+

@@ -1,0 +1,597 @@
+# Translations template for MenuXRay.
+# Copyright (C) 2026 MenuXRay contributors
+# This file is distributed under the same license as the MenuXRay project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MenuXRay\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 23:16+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Utility"
+msgstr ""
+
+msgid "Development"
+msgstr ""
+
+msgid "Office"
+msgstr ""
+
+msgid "Graphics"
+msgstr ""
+
+msgid "Internet"
+msgstr ""
+
+msgid "Sound & Video"
+msgstr ""
+
+msgid "Education"
+msgstr ""
+
+msgid "Games"
+msgstr ""
+
+msgid "Science"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "System tools"
+msgstr ""
+
+msgid "New launcher"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Create launcher"
+msgstr ""
+
+msgid "Choose…"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Optional: what does it do?"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Command to run, for example: my-app --option"
+msgstr ""
+
+msgid "Command"
+msgstr ""
+
+msgid "Icon name or file"
+msgstr ""
+
+msgid "Icon"
+msgstr ""
+
+msgid "Optional"
+msgstr ""
+
+msgid "Working folder"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "Words separated by ;"
+msgstr ""
+
+msgid "Keywords"
+msgstr ""
+
+msgid "Run in a terminal"
+msgstr ""
+
+#, python-format
+msgid "Will be saved as %s"
+msgstr ""
+
+#, python-format
+msgid "Executable found at %s"
+msgstr ""
+
+#, python-format
+msgid "The executable “%s” does not exist on the system."
+msgstr ""
+
+msgid "Images"
+msgstr ""
+
+msgid "Choose the program to run"
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Choose an icon"
+msgstr ""
+
+msgid "Choose the working folder"
+msgstr ""
+
+msgid "Select"
+msgstr ""
+
+msgid "Please enter a name."
+msgstr ""
+
+msgid "Please enter the command to run."
+msgstr ""
+
+msgid "Active and visible in the menu"
+msgstr ""
+
+msgid "Not shown in the menu"
+msgstr ""
+
+msgid "Orphan: it can no longer run"
+msgstr ""
+
+msgid "User"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "Flatpak"
+msgstr ""
+
+msgid "Snap"
+msgstr ""
+
+msgid "AppImage"
+msgstr ""
+
+msgid "Terminal"
+msgstr ""
+
+msgid "Orphan"
+msgstr ""
+
+msgid "Not in menu"
+msgstr ""
+
+msgid "Overridden"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "Orphans"
+msgstr ""
+
+msgid "Hidden"
+msgstr ""
+
+msgid "Overrides"
+msgstr ""
+
+msgid "Other desktop"
+msgstr ""
+
+msgid "Every entry in this group"
+msgstr ""
+
+msgid "Apps installed as Flatpaks"
+msgstr ""
+
+msgid "Apps installed as Snap packages"
+msgstr ""
+
+msgid "Shortcuts that launch an AppImage file"
+msgstr ""
+
+msgid "Apps that run inside a terminal window"
+msgstr ""
+
+msgid "Entries whose executable no longer exists"
+msgstr ""
+
+msgid "Entries that ask not to be shown in the menu (NoDisplay or Hidden)"
+msgstr ""
+
+msgid ""
+"Entries that share the same ID with another file. Only one of them is "
+"used: the one in the folder with the highest priority (the user folder "
+"wins over the system ones)"
+msgstr ""
+
+msgid "Entries meant for other desktop environments (OnlyShowIn / NotShowIn)"
+msgstr ""
+
+msgid "Select an app in the list to see everything about it."
+msgstr ""
+
+msgid "Scanning the menu…"
+msgstr ""
+
+msgid "Location"
+msgstr ""
+
+msgid "Execution"
+msgstr ""
+
+msgid "Menu and desktop"
+msgstr ""
+
+msgid "What it does"
+msgstr ""
+
+msgid "Shortcut actions"
+msgstr ""
+
+msgid "MIME types"
+msgstr ""
+
+msgid "Test run"
+msgstr ""
+
+msgid "Open folder"
+msgstr ""
+
+msgid "Copy path"
+msgstr ""
+
+msgid "View .desktop"
+msgstr ""
+
+msgid "Move to trash"
+msgstr ""
+
+msgid "Hide from menu"
+msgstr ""
+
+msgid "It also does not appear in the menu:"
+msgstr ""
+
+msgid "Ready to use (D-Bus activation, no direct executable)."
+msgstr ""
+
+msgid "File"
+msgstr ""
+
+msgid "ID"
+msgstr ""
+
+msgid "Origin"
+msgstr ""
+
+msgid "Package"
+msgstr ""
+
+msgid "Fetching…"
+msgstr ""
+
+msgid "Executable (Exec)"
+msgstr ""
+
+#, python-format
+msgid "%s  (not found)"
+msgstr ""
+
+msgid "TryExec"
+msgstr ""
+
+msgid "Runs in terminal"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Icon (name)"
+msgstr ""
+
+msgid "Icon file"
+msgstr ""
+
+msgid "not found"
+msgstr ""
+
+msgid "— (no icon set)"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Window class"
+msgstr ""
+
+msgid "Only show in"
+msgstr ""
+
+msgid "Do not show in"
+msgstr ""
+
+msgid "Overridden by"
+msgstr ""
+
+msgid "Replaces"
+msgstr ""
+
+msgid ""
+"This shortcut has no description. Check the “Executable (Exec)” field and"
+" the package to find out what it is."
+msgstr ""
+
+#, python-format
+msgid "Keywords: %s"
+msgstr ""
+
+#, python-format
+msgid "MIME types (%d)"
+msgstr ""
+
+msgid "Show in menu"
+msgstr ""
+
+msgid ""
+"Creates or edits a file in ~/.local/share/applications.\n"
+"It never touches system files and can be undone."
+msgstr ""
+
+msgid "not identified"
+msgstr ""
+
+msgid "Rescan (F5)"
+msgstr ""
+
+msgid "New launcher…"
+msgstr ""
+
+msgid "About MenuXRay"
+msgstr ""
+
+msgid "Quit"
+msgstr ""
+
+msgid "Main menu"
+msgstr ""
+
+msgid "Filter by name, ID or command…"
+msgstr ""
+
+msgid "No application matches the filter."
+msgstr ""
+
+msgid "Legend"
+msgstr ""
+
+msgid "Scanning…"
+msgstr ""
+
+#, python-format
+msgid "%d of %d entries"
+msgstr ""
+
+#, python-format
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "%d orphan"
+msgid_plural "%d orphans"
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "Could not create the launcher: %s"
+msgstr ""
+
+#, python-format
+msgid "Launcher “%s” created: %s"
+msgstr ""
+
+msgid "GIO could not parse the .desktop file."
+msgstr ""
+
+#, python-format
+msgid "“%s” was launched."
+msgstr ""
+
+#, python-format
+msgid "Could not launch “%s”: %s"
+msgstr ""
+
+#, python-format
+msgid "Could not open the folder: %s"
+msgstr ""
+
+#, python-format
+msgid "Path copied: %s"
+msgstr ""
+
+#, python-format
+msgid "Could not read the file: %s"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+#, python-format
+msgid "Could not change the entry: %s"
+msgstr ""
+
+#, python-format
+msgid "“%s” hidden. File: %s"
+msgstr ""
+
+#, python-format
+msgid "“%s” is visible in the menu again."
+msgstr ""
+
+#, python-format
+msgid "“%s” is visible again (override removed)."
+msgstr ""
+
+#, python-format
+msgid "Move “%s” to the trash?"
+msgstr ""
+
+#, python-format
+msgid "Only the shortcut %s is moved. The application itself is not uninstalled."
+msgstr ""
+
+#, python-format
+msgid "Could not move to the trash: %s"
+msgstr ""
+
+#, python-format
+msgid "Shortcut “%s” moved to the trash."
+msgstr ""
+
+#, python-format
+msgid "Version %s"
+msgstr ""
+
+msgid "October 2026"
+msgstr ""
+
+msgid ""
+"An X-ray for your application menu. See what every entry is, where it "
+"lives, which package owns it and whether it still works. Hide the entries"
+" you do not want, safely and reversibly."
+msgstr ""
+
+msgid "Designed for Linux desktops with GTK 3, such as GNOME, XFCE and LXQt."
+msgstr ""
+
+#, python-format
+msgid ""
+"The entries come from the .desktop files described by the %(desktop)s, "
+"found in the folders defined by the %(basedir)s: system, user, Flatpak "
+"and Snap."
+msgstr ""
+
+msgid "Desktop Entry Specification"
+msgstr ""
+
+msgid "XDG Base Directory Specification"
+msgstr ""
+
+msgid ""
+"The package that owns each entry is found with dpkg, rpm or pacman, when "
+"one of them is installed."
+msgstr ""
+
+msgid "Technologies used"
+msgstr ""
+
+msgid "Python 3 and PyGObject"
+msgstr ""
+
+msgid "GTK 3 with the built-in Adwaita theme and custom CSS for a GTK 4 look"
+msgstr ""
+
+msgid "GLib and GIO to launch apps and move files to the trash"
+msgstr ""
+
+msgid "freedesktop.org Desktop Entry and XDG specifications"
+msgstr ""
+
+msgid "Symbolic icons from your desktop's icon theme (Adwaita by default)"
+msgstr ""
+
+msgid ""
+"The icon is original artwork inspired by the style of the Papirus icon "
+"theme; nothing was copied from it."
+msgstr ""
+
+#, python-format
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Flatpak (user)"
+msgstr ""
+
+msgid "Flatpak (system)"
+msgstr ""
+
+#, python-format
+msgid "The TryExec “%s” was not found on the system."
+msgstr ""
+
+msgid "The .desktop file has no usable Exec line."
+msgstr ""
+
+#, python-format
+msgid "The Flatpak app “%s” is no longer installed."
+msgstr ""
+
+msgid "Broken symbolic link: the target file no longer exists."
+msgstr ""
+
+#, python-format
+msgid "Could not read the file (%s)."
+msgstr ""
+
+msgid "Invalid .desktop file: the [Desktop Entry] group is missing."
+msgstr ""
+
+msgid "NoDisplay=true: the app asks not to be shown in the menu."
+msgstr ""
+
+msgid "Hidden=true: the entry is marked as deleted."
+msgstr ""
+
+#, python-format
+msgid "OnlyShowIn=%s: does not include the current desktop."
+msgstr ""
+
+#, python-format
+msgid "NotShowIn=%s: excludes the current desktop."
+msgstr ""
+
+#, python-format
+msgid "Overridden by another file with the same ID: %s"
+msgstr ""
+
+#, python-format
+msgid "Flatpak: %s"
+msgstr ""
+
+#, python-format
+msgid "Snap: %s"
+msgstr ""
+
+msgid "AppImage (standalone file, no package manager)"
+msgstr ""
+
+msgid "Package of the shortcut"
+msgstr ""
+
+msgid "none (created by the user or by an app)"
+msgstr ""
+
+msgid "Package of the binary"
+msgstr ""
+
+msgid "none (file in the home folder)"
+msgstr ""
+
+msgid "The file has no [Desktop Entry] group."
+msgstr ""
+

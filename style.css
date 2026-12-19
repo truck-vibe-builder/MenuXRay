@@ -1,0 +1,192 @@
+/* MenuXRay - card-based, GTK4/Adwaita-style look on top of GTK3.
+
+   Everything sits on a "page" colour and every block is a "card" with a similar
+   but different colour. Change the two colours below to tune the whole look.
+   Uses only named colours from the Adwaita theme (light or dark) plus its own
+   state colours, so it looks the same on GNOME, XFCE or LXQt. */
+
+@define-color mx_page shade(@theme_bg_color, 0.95);
+@define-color mx_card @theme_bg_color;
+
+@define-color mx_ok    #2ec27e;
+@define-color mx_bad   #e01b24;
+@define-color mx_warn  #e5a50a;
+@define-color mx_lilac #9141ac;
+
+/* ---------- Page ---------- */
+.mx-page {
+    background-color: @mx_page;
+}
+.mx-body {
+    padding: 12px;
+}
+.mx-page scrolledwindow,
+.mx-page viewport,
+.mx-page list {
+    background-color: transparent;
+}
+
+/* ---------- Cards ---------- */
+.mx-card {
+    background-color: @mx_card;
+    border: 1px solid alpha(@theme_fg_color, 0.10);
+    border-radius: 12px;
+    box-shadow: 0 1px 2px alpha(black, 0.08);
+}
+.mx-pad {
+    padding: 14px 16px;
+}
+.mx-card-head {
+    padding: 12px 14px 4px 14px;
+}
+.mx-card-title {
+    font-size: 12px;
+    font-weight: 700;
+    opacity: 0.65;
+}
+
+/* ---------- Filter cards (left column) ---------- */
+.mx-filters {
+    padding: 2px 0 8px 0;
+}
+.mx-filters row {
+    margin: 1px 8px;
+    padding: 6px 8px;
+    border-radius: 8px;
+}
+.mx-filters row:hover {
+    background-color: alpha(@theme_fg_color, 0.06);
+}
+.mx-filters row:selected {
+    background-color: alpha(@theme_selected_bg_color, 0.22);
+    color: @theme_fg_color;
+}
+.mx-count {
+    font-size: 11px;
+    opacity: 0.65;
+}
+
+/* ---------- App cards (middle column) ---------- */
+.mx-list row {
+    background-color: @mx_card;
+    border: 1px solid alpha(@theme_fg_color, 0.10);
+    border-radius: 12px;
+    margin: 3px 6px 3px 2px;
+    padding: 8px 10px;
+    box-shadow: 0 1px 2px alpha(black, 0.08);
+}
+.mx-list row:hover {
+    background-color: shade(@mx_card, 1.04);
+}
+.mx-list row:selected {
+    background-color: alpha(@theme_selected_bg_color, 0.18);
+    border-color: @theme_selected_bg_color;
+    color: @theme_fg_color;
+}
+.mx-name {
+    font-weight: 600;
+    font-size: 13px;
+}
+.mx-sub {
+    font-size: 11px;
+    opacity: 0.65;
+}
+.mx-placeholder {
+    opacity: 0.6;
+    padding: 24px;
+}
+
+/* ---------- Status dots ---------- */
+.mx-dot {
+    min-width: 9px;
+    min-height: 9px;
+    border-radius: 99px;
+}
+.mx-dot-ok     { background-color: @mx_ok; }
+.mx-dot-orphan { background-color: @mx_bad; }
+.mx-dot-warn   { background-color: @mx_warn; }
+
+/* ---------- Origin chips ---------- */
+.mx-chip {
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 99px;
+    padding: 1px 8px;
+    background-color: alpha(@theme_fg_color, 0.10);
+}
+.mx-chip-user { background-color: alpha(@theme_selected_bg_color, 0.30); }
+.mx-chip-pkg  { background-color: alpha(@mx_warn, 0.32); }
+.mx-chip-term { background-color: alpha(@mx_lilac, 0.30); }
+.mx-chip-bad  { background-color: alpha(@mx_bad, 0.28); }
+
+/* ---------- Details cards (right column) ---------- */
+.mx-bigicon {
+    padding: 2px;
+}
+.mx-title {
+    font-size: 21px;
+    font-weight: 700;
+}
+.mx-dim {
+    opacity: 0.65;
+}
+.mx-section {
+    font-size: 12px;
+    font-weight: 700;
+    opacity: 0.6;
+}
+
+.mx-banner {
+    border-radius: 12px;
+    padding: 12px 14px;
+    border: 1px solid transparent;
+}
+.mx-banner-title {
+    font-weight: 700;
+}
+.mx-banner-ok {
+    background-color: alpha(@mx_ok, 0.14);
+    border-color: alpha(@mx_ok, 0.45);
+}
+.mx-banner-ok image   { color: @mx_ok; }
+.mx-banner-warn {
+    background-color: alpha(@mx_warn, 0.16);
+    border-color: alpha(@mx_warn, 0.55);
+}
+.mx-banner-warn image { color: @mx_warn; }
+.mx-banner-orphan {
+    background-color: alpha(@mx_bad, 0.13);
+    border-color: alpha(@mx_bad, 0.45);
+}
+.mx-banner-orphan image { color: @mx_bad; }
+
+.mx-prop {
+    padding: 8px 14px;
+}
+.mx-key {
+    font-size: 12px;
+    font-weight: 700;
+    opacity: 0.6;
+}
+.mx-val {
+    font-size: 12px;
+}
+.mx-mono {
+    font-family: monospace;
+}
+
+/* ---------- Action card ---------- */
+.mx-actionbar {
+    padding: 10px 12px;
+}
+
+/* ---------- Text colours ---------- */
+.mx-text-bad {
+    color: @mx_bad;
+}
+
+/* ---------- About dialog ---------- */
+.mx-about-title {
+    font-size: 26px;
+    font-weight: 800;
+}

@@ -1,0 +1,132 @@
+MenuXRay - releases
+===================
+
+The scripts in this folder (packaging/) are the "builders". Each one creates one kind of release.
+Everything they produce goes to the releases/ folder in the root of the project. The only other place they
+write to is build/, a temporary folder that they delete when they finish.
+
+Run them from the root of the project:
+
+    ./packaging/build-deb.sh
+    ./packaging/build-sh.sh
+
+MenuXRay is a Linux application made with GTK 3. Both releases use the Python and GTK libraries that are
+already installed on the computer, and none of them carries its own copy: GTK is big, and it is better
+that it follows the updates of the system. The version number comes from APP_VERSION in menuxray.py, so it is
+changed in one place only. Every builder understands --help.
+
+Which one should I use?
+
+  Ubuntu, Debian and derivatives, for everybody on the computer ...... build-deb.sh
+  Any Linux, only for you, without administrator rights ............. build-sh.sh
+
+Without installing anything, MenuXRay also runs straight from the source folder: python3 menuxray.py (see
+the README).
+
+
+--------------------------------------------------------------------------------------------------
+1. build-deb.sh
+--------------------------------------------------------------------------------------------------
+
+What it is:
+  The builder of the installer package for Debian, Ubuntu and derivatives. It installs MenuXRay for every
+  user of the computer, and apt installs the Python and GTK libraries it needs as dependencies.
+
+Output:
+  releases/menuxray_<version>_all.deb
+  One file for every processor architecture ("all").
+
+Build needs:
+  - dpkg-deb and gzip (already present on Debian and Ubuntu).
+  - Optional: gettext or python3-babel (to compile the message catalogues; without them the ones already
+    in locale/ are used).
+  - Optional, to check the package: lintian, appstream (appstreamcli), desktop-file-utils and libxml2-utils
+    (xmllint). Each check is skipped when its tool is not installed.
+  - No internet access.
+
+Install, update and remove:
+  Install:  sudo apt install ./releases/menuxray_<version>_all.deb
+  Update:   install the newer file the same way; it replaces the old version.
+  Remove:   sudo apt remove menuxray
+
+Notes:
+  - The package is called menuxray and the command is menuxray. Files go to /usr/bin/menuxray,
+    /usr/share/menuxray/, the applications menu, the icon theme, /usr/share/metainfo (what software centres
+    show), the manual page (man menuxray) and /usr/share/doc/menuxray/.
+  - Dependencies: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-pango-1.0.
+    Recommended: librsvg2-common (it lets GTK read the SVG icon) and adwaita-icon-theme.
+  - It replaces the test packages that were called menuxray-system and menuxray-standalone: if one of them is
+    installed, apt removes it when you install this one.
+  - The maintainer shown in the package comes from your git identity (git config user.name and user.email),
+    or from MAINTAINER="Name <mail>" ./packaging/build-deb.sh. If neither exists, a placeholder is used and
+    the builder warns you.
+  - The "What's new" text (software centres and the package changelog) is the RELEASE_NOTES list at the top
+    of the script. The release date is the day of the build; use RELEASE_DATE=YYYY-MM-DD to set it.
+  - If the file docs/screenshots/main.png exists, it is added to the data that software centres show.
+  - Removing the package does not touch what the application created in your home folder, because that
+    belongs to you: your own launchers and the files that hide entries, in ~/.local/share/applications.
+  - When a .deb file is opened directly, the Ubuntu software centre only shows the package name, its
+    description and "unknown" for the license. The full presentation is read after the installation.
+  - The package checks run at the lowest priority and are stopped after 300 seconds, so they can never freeze
+    the computer. Use CHECK_TIMEOUT=seconds to change the limit.
+  - KEEP_BUILD=1 keeps the build/ folder, to look inside the package tree.
+
+
+--------------------------------------------------------------------------------------------------
+2. build-sh.sh
+--------------------------------------------------------------------------------------------------
+
+What it is:
+  The builder of the installer for one user: a single shell script that installs MenuXRay for ONE user,
+  without administrator rights, on any Linux. The application uses the Python and GTK libraries of the system.
+
+Output:
+  releases/menuxray-<version>-install.sh
+  One file for every processor architecture. It is a shell script followed by the program files.
+
+Build needs:
+  - tar, gzip and sha256sum (already present on any Linux).
+  - Optional: gettext or python3-babel (see build-deb.sh).
+  - No internet access.
+
+Install, update and remove:
+  Install:  sh releases/menuxray-<version>-install.sh
+  Update:   run the newer installer; it replaces the installed program.
+  Remove:   sh releases/menuxray-<version>-install.sh --uninstall
+  Other options: --no-check (do not test the requirements), --version and --help.
+
+Notes:
+  - What the computer needs: Python 3, PyGObject and GTK 3. The installer checks it, and if something is
+    missing it prints the command to install it for Debian and Ubuntu, Fedora and Arch.
+  - Files are placed in your home folder (XDG_DATA_HOME is respected):
+        ~/.local/share/menuxray/                       the program
+        ~/.local/bin/menuxray                          the command
+        ~/.local/share/applications/<id>.desktop       the menu entry
+        ~/.local/share/icons/hicolor/scalable/apps/    the icon
+    If ~/.local/bin is not in your PATH, the command only works in a terminal after you add it; the menu
+    entry works anyway.
+    The menu entry points to the icon by its full path, so the icon shows in the applications menu and in the
+    dock whatever the icon theme of your user contains.
+  - Updating or removing deletes the files of the program only. Your own launchers and the files that
+    hide entries, in ~/.local/share/applications, are never touched.
+  - The installer refuses to run as root, refuses to overwrite a "menuxray" command in ~/.local/bin that it
+    did not create, and checks its own integrity (SHA-256) before installing anything.
+  - Run it from a file, as shown above (it does not work through a pipe).
+  - If the menuxray package is also installed, the user installation takes precedence for that user, since
+    both use the same menu entry name. It is better to keep only one of them.
+  - KEEP_BUILD=1 keeps the build/ folder.
+
+
+--------------------------------------------------------------------------------------------------
+Common notes
+--------------------------------------------------------------------------------------------------
+
+  - Environment variables:
+        KEEP_BUILD=1              keep the temporary build/ folder (both builders)
+        MAINTAINER="Name <mail>"  the maintainer of the .deb package
+        RELEASE_DATE=YYYY-MM-DD   the release date of the .deb package (default: today)
+        CHECK_TIMEOUT=seconds     stop a package check after this time (default: 300)
+  - The releases/ and build/ folders are not part of the source code (they are in .gitignore). To publish a
+    version, build the releases you want and upload the files in releases/ to the GitHub release.
+  - If a builder stops with an error, the message says what is missing and how to install it.
+  - The two builders are independent of each other: each one can be run alone, in any order.
