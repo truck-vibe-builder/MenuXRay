@@ -2,6 +2,10 @@
   <img src="assets/menuxray.svg" width="128" alt="MenuXRay icon">
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/main.png" width="820" alt="MenuXRay main window">
+</p>
+
 <h1 align="center">MenuXRay</h1>
 
 <p align="center">
