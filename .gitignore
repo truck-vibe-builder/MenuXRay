@@ -1,0 +1,18 @@
+# Build outputs
+/build/
+/releases/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Translation build artifacts (kept: locale/*.mo is used when running from source)
+*.mo
+!locale/*/*/menuxray.mo
+
+# Editors / OS
+*.swp
+.idea/
+.vscode/
+.DS_Store
